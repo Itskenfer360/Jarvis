@@ -22,7 +22,7 @@ WAKE_WORD = "jarvis"
 RUTA_CSV = "registro_jarvis.csv"
 RUTA_GRAFICA = "grafica_jarvis.png"
 URL_REPO = "https://github.com/Itskenfer360/Jarvis"
-URL_CODIGO = "https://github.com/Itskenfer360/Jarvis/blob/main/jarvis.py"
+URL_CODIGO = "https://github.com/Itskenfer360/Jarvis/blob/main/jarvis3.0.py"
 
 SITIOS_WEB = {
     "google": ("Google", "https://www.google.com"),
